@@ -1,0 +1,53 @@
+name: Bug report
+description: Report a reproducible problem without private device data
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Remove serial numbers, recovered media, credentials, and private paths before submitting.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: 1.1.0
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Host platform and Python version
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Android vendor, model, and version
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and configuration
+      description: Redact identifiers and private paths.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Observed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: checkboxes
+    id: authorization
+    attributes:
+      label: Authorization
+      options:
+        - label: I am authorized to examine the device and data involved.
+          required: true

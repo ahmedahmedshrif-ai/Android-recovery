@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=58"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "android-recovery-cli"
+version = "1.1.0"
+description = "Read-only Android Trash acquisition and deleted-preview recovery over ADB"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "Android Recovery contributors"}]
+keywords = ["android", "adb", "data-recovery", "digital-forensics", "mediastore"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: System :: Archiving :: Backup",
+  "Topic :: System :: Recovery Tools",
+]
+dependencies = []
+
+[project.scripts]
+android-recovery = "mobile_recovery.cli:main"
+
+[tool.setuptools]
+packages = ["mobile_recovery"]
